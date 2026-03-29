@@ -1,0 +1,101 @@
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: black;
+  color: white;
+}
+
+header {
+  padding: 0px 160px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+}
+
+/* logo do header*/
+header div img{
+  height: 70px; 
+  font-weight: 700;
+}
+
+/* botões do header*/
+header nav a {
+  text-decoration: none;
+  font-weight: 500;
+  color: gray;
+}
+/*pseudo-selector dos botões header*/
+header nav a:hover {
+  color: white;
+}
+/*espaçamento entres os botões do header*/
+header nav {
+  display: flex;
+  gap: 15px ;
+}
+
+/*primeiro section do site*/
+
+section {
+  display: block;
+  margin: auto;
+  max-width: 600px;
+  margin-top: 60px;
+}
+/*Container*/
+.hero-container{
+  
+  text-align: center;
+  max-width: 600px;
+}
+
+.hero-container h1{
+  font-size: 64px;
+  font-weight: 900;
+  line-height: 1.1;
+  max-width: 600px;
+  letter-spacing: -1px;
+  margin: 10px;
+}
+
+.hero-container p{
+
+  max-width: 500px;
+  color: #aaa;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0 auto;
+
+}
+
+
+.hero-btn{
+  margin-top: 16px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+.hero-btn a{
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: bold;
+  padding: 10px 10px;
+  transition: 0.3s;
+  min-width: 100px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-projetos {
+  color: black;
+  background-color: white;
+}
+.btn-contato {
+  color: white;
+  background-color: rgba(255, 255, 255, 0.15);
+}
