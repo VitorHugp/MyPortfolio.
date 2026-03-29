@@ -15,7 +15,7 @@
   // workbench
   "workbench.editor.enablePreview": false,
   "workbench.iconTheme": "material-icon-theme",
-  "workbench.colorTheme": "Aura Dark",
+  "workbench.colorTheme": "VS Code Dark",
 
   // prettier
   "editor.defaultFormatter": "esbenp.prettier-vscode",
